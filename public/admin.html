@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Admin</title>
+
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="logo.png" class="logo">
+
+    <h1>Dashboard FORSAHABAT</h1>
+
+    <button class="logout-btn"
+    onclick="logoutAdmin()">
+        Logout
+    </button>
+
+    <input
+    type="text"
+    id="cari"
+    placeholder="Cari nama pendaftar..."
+    onkeyup="cariData()">
+
+    <table id="tabelPendaftar">
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Pendaftar</h3>
+            <p id="totalPendaftar">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Diterima</h3>
+            <p id="totalDiterima">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Ditolak</h3>
+            <p id="totalDitolak">0</p>
+        </div>
+
+    </div>
+
+    <table id="tabelPendaftar">
+
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nama</th>
+            <th>Kelas</th>
+            <th>Jurusan</th>
+            <th>Status</th>
+            <th>Aksi</th>
+        </tr>
+        </thead>
+
+        <tbody></tbody>
+
+    </table>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

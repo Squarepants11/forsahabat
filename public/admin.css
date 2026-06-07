@@ -1,0 +1,69 @@
+body{
+    background:#050816;
+    color:white;
+    font-family:Arial,sans-serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+}
+
+.login-box{
+
+    background:#111827;
+
+    padding:30px;
+
+    width:350px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 20px #3b82f6;
+}
+
+.logo{
+
+    width:100px;
+
+    display:block;
+
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+}
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    margin-bottom:10px;
+
+    border:none;
+
+    border-radius:10px;
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#3b82f6;
+
+    color:white;
+
+    cursor:pointer;
+}

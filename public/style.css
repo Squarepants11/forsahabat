@@ -1,0 +1,370 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Segoe UI',sans-serif;
+
+    color:white;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:
+    radial-gradient(circle at 10% 20%,
+    rgba(37,99,235,.35),
+    transparent 30%),
+
+    radial-gradient(circle at 90% 10%,
+    rgba(124,58,237,.35),
+    transparent 30%),
+
+    radial-gradient(circle at 50% 90%,
+    rgba(6,182,212,.25),
+    transparent 35%),
+
+    #030712;
+}
+
+/* HERO */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+.logo{
+
+    width:180px;
+
+    margin-bottom:25px;
+
+    filter:
+    drop-shadow(0 0 25px #3b82f6)
+    drop-shadow(0 0 50px #2563eb);
+
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+}
+
+.hero h1{
+
+    font-size:72px;
+
+    font-weight:800;
+
+    letter-spacing:3px;
+
+    text-shadow:
+    0 0 20px #60a5fa,
+    0 0 40px #3b82f6,
+    0 0 80px #2563eb;
+}
+
+.hero h3{
+
+    margin-top:15px;
+
+    color:#93c5fd;
+
+    letter-spacing:2px;
+}
+
+.subtitle{
+
+    max-width:700px;
+
+    margin-top:25px;
+
+    color:#cbd5e1;
+
+    line-height:1.8;
+
+    font-size:18px;
+}
+
+.hero-button{
+
+    margin-top:35px;
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:16px 35px;
+
+    border-radius:15px;
+
+    font-weight:bold;
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+
+    box-shadow:
+    0 0 30px rgba(59,130,246,.5);
+
+    transition:.3s;
+}
+
+.hero-button:hover{
+
+    transform:
+    translateY(-4px)
+    scale(1.03);
+
+}
+
+/* FITUR */
+
+.features{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    margin-top:-120px;
+
+    margin-bottom:80px;
+}
+
+.feature-card{
+
+    background:
+    rgba(255,255,255,.05);
+
+    backdrop-filter:
+    blur(20px);
+
+    border:
+    1px solid rgba(255,255,255,.1);
+
+    border-radius:24px;
+
+    padding:30px;
+
+    transition:.3s;
+}
+
+.feature-card:hover{
+
+    transform:
+    translateY(-10px);
+
+    box-shadow:
+    0 0 35px
+    rgba(59,130,246,.4);
+}
+
+.feature-card h2{
+
+    margin-bottom:15px;
+}
+
+.feature-card p{
+
+    color:#cbd5e1;
+
+    line-height:1.7;
+}
+
+/* FORM */
+
+.form-section{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    margin-bottom:100px;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    backdrop-filter:
+    blur(25px);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+    0 0 50px rgba(37,99,235,.25);
+}
+
+.form-section h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    font-size:32px;
+}
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:16px;
+
+    border-radius:14px;
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    background:
+    rgba(255,255,255,.04);
+
+    color:white;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus{
+
+    border:
+    1px solid #60a5fa;
+
+    box-shadow:
+    0 0 20px
+    rgba(96,165,250,.4);
+}
+
+textarea{
+
+    min-height:140px;
+}
+
+button{
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:14px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    color:white;
+
+    cursor:pointer;
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+
+    box-shadow:
+    0 0 25px rgba(59,130,246,.4);
+
+    transition:.3s;
+}
+
+button:hover{
+
+    transform:
+    translateY(-3px)
+    scale(1.02);
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h1{
+
+        font-size:42px;
+    }
+
+    .hero h3{
+
+        font-size:16px;
+    }
+
+    .subtitle{
+
+        font-size:15px;
+    }
+
+    .logo{
+
+        width:120px;
+    }
+
+    .features{
+
+        margin-top:0;
+    }
+
+    .form-section{
+
+        padding:25px;
+    }
+
+}
