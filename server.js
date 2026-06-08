@@ -98,8 +98,6 @@ app.post("/login", async (req, res) => {
 
 app.post("/daftar", async (req, res) => {
 
-    try {
-
         const {
             nama = "",
             kelas = "",
