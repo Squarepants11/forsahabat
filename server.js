@@ -8,6 +8,8 @@ const PDFDocument = require("pdfkit");
 const app = express();
 
 app.use(cors());
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
 app.use(bodyParser.json());
 app.use(express.static("public"));
 app.use(session({
@@ -16,11 +18,18 @@ app.use(session({
     saveUninitialized: false
 }));
 
+console.log("MYSQLHOST =", process.env.MYSQLHOST);
+console.log("MYSQLUSER =", process.env.MYSQLUSER);
+console.log("MYSQLPASSWORD =", process.env.MYSQLPASSWORD);
+console.log("MYSQLDATABASE =", process.env.MYSQLDATABASE);
+console.log("MYSQLPORT =", process.env.MYSQLPORT);
+
 const pool = mariadb.createPool({
-    host: "localhost",
-    user: "rifqi",
-    password: "Rifqi@2026_DB!",
-    database: "forsahabat",
+    host: process.env.MYSQLHOST,
+    user: process.env.MYSQLUSER,
+    password: process.env.MYSQLPASSWORD,
+    database: process.env.MYSQLDATABASE,
+    port: process.env.MYSQLPORT,
     connectionLimit: 5
 });
 
@@ -89,15 +98,17 @@ app.post("/login", async (req, res) => {
 
 app.post("/daftar", async (req, res) => {
 
-    const {
-        nama,
-        kelas,
-        jurusan,
-        whatsapp,
-        alamat,
-        keahlian,
-        alasan
-    } = req.body;
+    try {
+
+        const {
+            nama = "",
+            kelas = "",
+            jurusan = "",
+            whatsapp = "",
+            alamat = "",
+            keahlian = "",
+            alasan = ""
+        } = req.body;
 
     let conn;
 

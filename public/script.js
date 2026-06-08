@@ -22,7 +22,7 @@ document
 
     };
 
-    const response = await fetch("/daftar", {
+    const response = await fetch("https://forsahabat-production.up.railway.app/daftar", {
 
         method: "POST",
 
